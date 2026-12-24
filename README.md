@@ -64,7 +64,7 @@ Agradecimiento especial a **PCBWay** por apoyar el desarrollo de proyectos abier
 
 | Versión | Estado | Cambios principales |
 |---------|--------|---------------------|
-| **v1.2 Mini** | 🚧 En desarrollo | - Versión compacta **10×10 cm** para reducir costes de fabricación en JLCPCB<br>- Basada en v1.2, mismas funcionalidades en formato reducido |
+| **v1.2 Mini** | ✅ Probada | - Versión compacta **10×10 cm** para reducir costes de fabricación en JLCPCB<br>- Basada en v1.2, mismas funcionalidades en formato reducido |
 | **v1.2** | ✅ Probada | - **Sistema watchdog** mediante relé<br>- Nuevo boost<br>- Footprint actualizado para **XIAO nRF52840**<br>- Pistas del E22 aumentadas de tamaño para soportar 1W<br>- **Condensadores de tántalo en entrada E22** para estabilidad<br>- Redistribución de componentes para **reducir ruido RF**<br>- **Planos de tierra mejorados**<br>- **BMS movida a la parte inferior**<br>- Componentes movidos a **cara posterior**<br>- Mejora general de layout y EMI |
 | **v1.1** | ✅ Probada | - Corregidos fallos de diseño de v1.0<br>- **Resuelto problema de reinicios con TLV840**<br>- Añadido soporte **BME680** (sensor gas)<br>- Añadido soporte **AHT20** (temp/humedad)<br>- Añadido soporte **SD30CRMA** (carga solar)<br>- **Fusible por cada celda** 18650<br>- **Conector serial** para conexión entre PCBs<br>- **Pulsador físico de reset**<br>- **Pantalla OLED opcional**<br>- Mejoras generales de routing |
 | **v1.0** | ✅ Probada | - Versión inicial de **Albatastic PRO**<br>- Diseño modular "Choose your fighter"<br>- Compatible con caja Famatel 3072<br>- Soporte múltiples MCU, radios y sensores |
@@ -113,7 +113,7 @@ Agradecimiento especial a **PCBWay** por apoyar el desarrollo de proyectos abier
 
 ---
 
-### 🧩 Diseño físico — **Versión V1.2 Mini** *(En desarrollo)*
+### 🧩 Diseño físico — **Versión V1.2 Mini** 
 
 PCB compacta de **10×10 cm** basada en la v1.2, diseñada para reducir el coste de fabricación en servicios como JLCPCB. Mantiene las mismas funcionalidades principales en un formato más pequeño.
 
@@ -487,7 +487,7 @@ Special thanks to **PCBWay** for supporting the development of open and communit
 
 | Version | Status | Main changes |
 |---------|--------|---------------------|
-| **v1.2 Mini** | 🚧 In development | - Compact **10×10 cm** version to reduce manufacturing costs on JLCPCB<br>- Based on v1.2, same features in a smaller form factor |
+| **v1.2 Mini** | ✅ Tested | - Compact **10×10 cm** version to reduce manufacturing costs on JLCPCB<br>- Based on v1.2, same features in a smaller form factor |
 | **v1.2** | ✅ Tested | - **Watchdog system** via relay<br>- New boost<br>- Updated footprint for **XIAO nRF52840**<br>- E22 traces widened to support 1W<br>- **Tantalum capacitors on E22 input** for stability<br>- Component redistribution to **reduce RF noise**<br>- **Improved ground planes**<br>- **BMS moved to bottom side**<br>- Components moved to **back side**<br>- General layout and EMI improvements |
 | **v1.1** | ✅ Tested | - Fixed design flaws from v1.0<br>- **Resolved reboot issue with TLV840**<br>- Added **BME680** support (gas sensor)<br>- Added **AHT20** support (temp/humidity)<br>- Added **SD30CRMA** support (solar charging)<br>- **Fuse per 18650 cell**<br>- **Serial connector** for PCB-to-PCB connection<br>- **Physical reset button**<br>- **Optional OLED display**<br>- General routing improvements |
 | **v1.0** | ✅ Tested | - Initial **Albatastic PRO** release<br>- Modular "Choose your fighter" design<br>- Compatible with Famatel 3072 enclosure<br>- Support for multiple MCUs, radios and sensors |
@@ -534,7 +534,7 @@ Special thanks to **PCBWay** for supporting the development of open and communit
 
 ---
 
-### 🧩 Physical Design — **Version V1.2 Mini** *(In development)*
+### 🧩 Physical Design — **Version V1.2 Mini** 
 
 Compact **10×10 cm** PCB based on the v1.2, designed to reduce manufacturing costs on services like JLCPCB. Maintains the same main features in a smaller form factor.
 
